@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:30:56.867Z",
+  "generated_at": "2026-12-24T22:31:11.621Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -134,7 +134,7 @@
       "url": "https://www.deep-ml.com/problems/66",
       "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
       "first_solved_at": "2026-12-24T22:30:55.941Z",
-      "last_pushed_at": "2026-12-24T22:30:55.941Z",
+      "last_pushed_at": "2026-12-24T22:31:10.726Z",
       "language": "python",
       "lines": 15
     }
